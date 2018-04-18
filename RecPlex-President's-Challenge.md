@@ -1,1 +1,0 @@
-We will develop requirements to the President's Challenge application (for student use) and Admin use.  
